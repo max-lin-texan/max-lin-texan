@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
+  <title id="title">Designed for discovery</title>
+  <desc id="desc">A minimalist light closing graphic with connected cyan and indigo nodes.</desc>
+  <path d="M40 56h155m610 0h155" stroke="#DCE3ED" stroke-width="1"/>
+  <g fill="none" stroke="#0891B2" stroke-opacity=".7">
+    <path d="m200 56 28-14 28 14 28-14 28 14m404 0 28-14 28 14 28-14 28 14" stroke-width="1.2"/>
+    <circle cx="200" cy="56" r="3" fill="#0891B2"/><circle cx="256" cy="56" r="3" fill="#4F46E5"/>
+    <circle cx="312" cy="56" r="3" fill="#0891B2"/><circle cx="688" cy="56" r="3" fill="#0891B2"/>
+    <circle cx="744" cy="56" r="3" fill="#4F46E5"/><circle cx="800" cy="56" r="3" fill="#0891B2"/>
+  </g>
+  <text x="500" y="48" text-anchor="middle" fill="#0F172A" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="550">Designed for discovery.</text>
+  <text x="500" y="74" text-anchor="middle" fill="#475569" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Built with curiosity.</text>
+</svg>
